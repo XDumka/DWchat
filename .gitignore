@@ -1,6 +1,7 @@
 build/
 .gradle/
 run/
+/dwchat-*.jar
 .idea/
 *.iml
 *.log
