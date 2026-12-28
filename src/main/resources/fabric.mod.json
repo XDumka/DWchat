@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "dwchat",
+	"version": "${version}",
+	"name": "DW Chat",
+	"description": "Client-side chat tabs, prefixes and chat focus tweaks for Minecraft 26.2, ported from Evo Extras",
+	"authors": [
+		"XDumka"
+	],
+	"license": "Apache-2.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"me.XDumka.dwchat.DwChatClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "dwchat.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
